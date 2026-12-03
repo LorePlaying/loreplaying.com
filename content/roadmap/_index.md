@@ -9,9 +9,9 @@ description: "The development roadmap for Lore Playing."
 
 ## 🤔 Planned
 - [ ] **Frankenstein** in Spring term in 2027 #english-literature
-- [ ][Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in Spring term in 2027. #anime, #ttrpg
-- [ ][Zine](https://en.wikipedia.org/wiki/Zine) series.
-- [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series.
+- [ ] [Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in Spring term in 2027. #anime, #ttrpg
+- [ ] [Zine](https://en.wikipedia.org/wiki/Zine) series.
+- [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series.
 
 ## 😎 Launched
 - [x] [Literary Atlas](https://loreplaying.com/map/) with searchable works, mapped locations, and narrative journeys. (Still in develoment)
