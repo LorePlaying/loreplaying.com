@@ -8,14 +8,14 @@ description: "The development roadmap for Lore Playing."
 - [ ] **World of Warcraft.** in Fall term in 2026. #video-game, #mmorpg
 
 ## 🤔 Planned
-- [ ] **Frankenstein** in Spring term in 2027 #english-literature
-- [ ] [Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in Spring term in 2027. #anime, #ttrpg
-- [ ] [Zine](https://en.wikipedia.org/wiki/Zine) series.
-- [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series.
+- [ ] **Frankenstein** in the Spring Term of 2027 #english-literature
+- [ ] [Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in the Spring term of 2027. #anime, #ttrpg
+- [ ] [Zine](https://en.wikipedia.org/wiki/Zine) series. (~ Fall Term of 2027)
+- [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series. (~ Spring Term of 2028)
 
 ## 😎 Launched
-- [x] [Literary Atlas](https://loreplaying.com/map/) with searchable works, mapped locations, and narrative journeys. (Still in develoment)
-- [x] Project website is launched on [GitHub](https://github.com/LorePlaying/loreplaying.com) as an open source repository.
+- [x] Nov. 2026 [Literary Atlas](https://loreplaying.com/map/) with searchable works, mapped locations, and narrative journeys. (Still in develoment)
+- [x] Sept. 2026 - Project website is launched on [GitHub](https://github.com/LorePlaying/loreplaying.com) as an open source repository.
 
 ## 👎 Project Hail Mary
 Projects that kind of "[Hail Mary](https://youtu.be/rj6rJzs029A?si)" for us:
