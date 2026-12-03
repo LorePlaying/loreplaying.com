@@ -4,13 +4,14 @@ description: "The development roadmap for Lore Playing."
 ---
 
 ## 🥰 Active
-- [x] **İyeler** (Turkic mythology).
-- [ ] **W.oW.** (MMORPG) in Fall term in 2026.
-- [ ] **Frankenstein** (Gothic novel) in Fall term in 2026 (may delay to Spring term in 2027)
+- [x] **İyeler** (2 sessions held). #turkic-mythology
+- [ ] **World of Warcraft.** in Fall term in 2026. #video-game, #mmorpg
 
 ## 🤔 Planned
-- [ ][Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) TTRPG in Spring term in 2027.
-- [ ][Zine](https://en.wikipedia.org/wiki/Zine) and [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series.
+- [ ] **Frankenstein** in Spring term in 2027 #english-literature
+- [ ][Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in Spring term in 2027. #anime, #ttrpg
+- [ ][Zine](https://en.wikipedia.org/wiki/Zine) series.
+- [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series.
 
 ## 😎 Launched
 - [x] [Literary Atlas](https://loreplaying.com/map/) with searchable works, mapped locations, and narrative journeys. (Still in develoment)
