@@ -14,8 +14,8 @@ description: "The development roadmap for Lore Playing."
 - [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series. (~ Spring Term of 2028)
 
 ## 😎 Launched
-- [x] Nov. 2026 [Literary Atlas](https://loreplaying.com/map/) with searchable works, mapped locations, and narrative journeys. (Still in develoment)
-- [x] Sept. 2026 - Project website is launched on [GitHub](https://github.com/LorePlaying/loreplaying.com) as an open source repository.
+- [x] Nov. 2026, [Literary Atlas](https://loreplaying.com/map/) with searchable works, mapped locations, and narrative journeys. (Still in develoment)
+- [x] Sept. 2026, Project website is launched on [GitHub](https://github.com/LorePlaying/loreplaying.com) as an open source repository.
 
 ## 👎 Project Hail Mary
 Projects that kind of "[Hail Mary](https://youtu.be/rj6rJzs029A?si)" for us:
