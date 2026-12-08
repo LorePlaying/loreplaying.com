@@ -9,6 +9,7 @@ description: "The development roadmap for Lore Playing."
 
 ## 🤔 Planned
 - [ ] **Frankenstein, Dracula, Wuthering Heights** in the Spring Term of 2027 #english-literature #gothic
+- [ ] Character building tools that works with each genre, style.
 - [ ] [Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in the Spring term of 2027. #anime, #ttrpg
 - [ ] [Zine](https://en.wikipedia.org/wiki/Zine) series. (~ Fall Term of 2027)
 - [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series. (~ Spring Term of 2028)
