@@ -4,13 +4,13 @@ description: "The development roadmap for Lore Playing."
 ---
 
 ## 🥰 Active
-- [x] **İyeler** (2 sessions held). #turkic-mythology
-- [ ] **World of Warcraft.** in Fall term in 2026. #video-game, #mmorpg
+- [ ] [Fate](https://en.wikipedia.org/wiki/Fate/Stay_Night)like, scheduled on 2026-12-14. #anime, #ttrpg
+- [x] [WoW](https://en.wikipedia.org/wiki/World_of_Warcraft)like, 1 session held on 2026-12-10. #video-game, #mmorpg
+- [x] [İye](https://en.wikipedia.org/wiki/%C4%B0ye)ler 2 sessions held on 2026-10-16, 2026-10-28. #turkic-mythology
 
 ## 🤔 Planned
 - [ ] **Frankenstein, Dracula, Wuthering Heights** in the Spring Term of 2027 #english-literature #gothic
 - [ ] Character building tools that works with each genre, style.
-- [ ] [Fate like](https://en.wikipedia.org/wiki/Fate/Stay_Night) in the Spring term of 2027. #anime, #ttrpg
 - [ ] [Zine](https://en.wikipedia.org/wiki/Zine) series. (~ Fall Term of 2027)
 - [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series. (~ Spring Term of 2028)
 
