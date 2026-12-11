@@ -13,7 +13,7 @@ description: "The development roadmap for Lore Playing."
 
 #### Meetings
 - [ ] Vampire #gothic in the Spring Term of 2027
-- [ ] **Frankenstein, Dracula, Wuthering Heights** in the Spring Term of 2027 #english-literature #gothic
+- [ ] Frankenstein, Dracula, Wuthering Heights in the Spring Term of 2027 #english-literature #gothic
 
 #### Features
 - [ ] Character Building tool.
