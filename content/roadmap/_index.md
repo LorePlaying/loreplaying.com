@@ -5,7 +5,7 @@ description: "The development roadmap for Lore Playing."
 
 ## 🥰 Active
 
-- [ ] [Fate](https://en.wikipedia.org/wiki/Fate/Stay_Night)like, scheduled on 2026-12-14. #anime, #ttrpg
+- [ ] [Fate](https://en.wikipedia.org/wiki/Fate/Stay_Night)like, scheduled on 2026-12-21. #anime, #ttrpg
 - [x] [WoW](https://en.wikipedia.org/wiki/World_of_Warcraft)like, 1 session held on 2026-12-10. #video-game, #mmorpg
 - [x] [İye](https://en.wikipedia.org/wiki/%C4%B0ye)ler 2 sessions held on 2026-10-16, 2026-10-28. #turkic-mythology
 
