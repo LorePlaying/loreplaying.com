@@ -1,127 +1,218 @@
-# L🫆RE PLAYING
+<div align="center">
 
-> **Role-play on the canonic stories.**
+<img src="assets/img/lp-logo.svg" alt="Lore Playing logo" width="180">
 
-[**Lore Playing**](https://loreplaying.com/) is a creative project built around the **Lore Play Workflow (LPW)** — a framework for transforming established stories, myths, literature, and other canonical works into interactive role-playing experiences.
+# L🫆RE PLAY
 
-The project explores what happens when a known story becomes something that can be **played**, rather than simply read or watched.
+### Role-play on the canonic stories.
+
+[Website](https://loreplaying.com/) ·
+[Roadmap](https://loreplaying.com/roadmap/) ·
+[Literary Atlas](https://loreplaying.com/map/) ·
+[Library](https://loreplaying.com/library/) ·
+[How to Play](https://loreplaying.com/workflow/)
+
+<br>
+
+</div>
+
+**Lore Playing (LP)** is an evolving creative ecosystem for turning literature, mythology, history, games, and fictional worlds into interactive role-playing experiences.
+
+The canon is the starting point—not a cage. Lore Playing gives Players, Lore Masters, researchers, writers, designers, and developers ways to explore familiar stories and imagine what happens beyond their original endings.
+
+> **Read the past. Enter the story. Make choices. Create new lore.**
+
+---
 
 ## Latest updates
 
-- The homepage has been redesigned with a bolder, interactive presentation and direct links to the main experiences.
-- Printable materials are available for both Players and Lore Masters:
-  - [Player Character Sheet](https://loreplaying.com/print-out/)
-  - [Lore Master Guide](https://loreplaying.com/print-out/)
-- The [Lore Play workflow](https://loreplaying.com/workflow/) now explains the preparation and play steps for both roles.
-- The [project roadmap](https://loreplaying.com/roadmap/) has been refreshed with the active, planned, launched, and project-hail-mary work.
+| Update | What changed |
+| --- | --- |
+| 🗺️ **Literary Atlas** | Search works, authors, periods, and mapped locations, then follow narrative journeys across interactive maps. |
+| 🏛️ **Library** | Browse a growing pass-it-on library of books and research resources. |
+| 🎲 **Interactive D20** | Use the website's animated D20 tool at the session table. |
+| 🖨️ **Printable materials** | Download a Player Character Sheet and Lore Master Guide. |
+| 🎭 **Session workflow** | Follow clear preparation and play steps for Players and Lore Masters. |
+| 📣 **Open roadmap** | See active meetings, planned products and features, launched work, and future projects. |
+| 🌐 **New visual identity** | Explore a redesigned, responsive homepage and a bolder presentation of the Lore Playing universe. |
 
-## About
+The newest developments are always tracked on the **[Lore Playing Roadmap](https://loreplaying.com/roadmap/)**.
 
-Lore Playing is the central home for projects created with the Lore Play Workflow.
+---
 
-The idea is simple:
+## Explore Lore Playing
 
-**Start with lore.
-Understand the canon.
-Build the world.
-Play within it.**
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🗺️ Literary Atlas</h3>
+      <p>Explore searchable works, mapped places, literary periods, and narrative journeys.</p>
+      <a href="https://loreplaying.com/map/">Open the atlas</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📚 Library</h3>
+      <p>Discover books and resources collected for Lore Playing projects and research.</p>
+      <a href="https://loreplaying.com/library/">Browse the library</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎲 D20</h3>
+      <p>Bring a little uncertainty into the table with an interactive D20 roller.</p>
+      <a href="https://loreplaying.com/d20/">Roll the D20</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🖨️ Print Out</h3>
+      <p>Use printable character sheets and guides for Players and Lore Masters.</p>
+      <a href="https://loreplaying.com/print-out/">Get the print-outs</a>
+    </td>
+    <td valign="top">
+      <h3>🎭 How to Play</h3>
+      <p>Learn the complete flow of a Lore Playing session, preparation, and pre-session work.</p>
+      <a href="https://loreplaying.com/workflow/">Read the workflow</a>
+    </td>
+    <td valign="top">
+      <h3>🧭 Roadmap</h3>
+      <p>Follow upcoming meetings, tools, collections, publications, and larger projects.</p>
+      <a href="https://loreplaying.com/roadmap/">View upcoming ideas</a>
+    </td>
+  </tr>
+</table>
 
-Rather than replacing the original story, Lore Playing uses canonical material as a foundation for new interactive experiences.
+---
 
-## Lore Play Workflow
+## How a project begins
 
-This project relies on **LPW — Lore Play Workflow**.
+Lore Playing is built around participation rather than one fixed activity:
 
-LPW is a workflow for creating interactive narratives through lore. It can be adapted to different formats, including games, visual novels, role-playing experiences, and other interactive forms.
+```text
+Choose a story
+      ↓
+Research the canon and its world
+      ↓
+Shape characters and roles
+      ↓
+Prepare the meeting and session
+      ↓
+Play, decide, and create new lore
+```
 
-→ [**Lore Play Workflow**](https://github.com/kamilfatsa/lpw)
+A project may become a tabletop session, a literary atlas, a game, a publication, a collection of cards or zines, or a completely new experiment.
 
-## The Website
+---
 
-The [Lore Playing website](https://loreplaying.com/) serves as the central hub for the project.
+## Planned and possible directions
 
-It currently includes:
+The [Roadmap](https://loreplaying.com/roadmap/) covers the project's active and future work. Current directions include:
 
-* **Library** — a collection of books and literary resources related to the project.
-* **Dice** — an interactive D20 tool for role-playing.
-* **Print Out** — printable Player Character Sheets and Lore Master Guides.
-* **How to Play** — a step-by-step Lore Play workflow for Players and Lore Masters.
-* **Roadmap** — active, planned, and launched project work.
-* **Contributors** — people who contribute to Lore Playing and its projects.
-* **Language** — English only.
-* **Open repository activity** — recent GitHub contributions displayed on the homepage.
+- **Meetings and campaigns** inspired by literature, mythology, games, anime, and folklore
+- **Character-building tools** and Lore Master support
+- **Achievement and progress systems**
+- **Collectible cards**, zines, chapbooks, and gamebooks
+- **Research and publication projects**
+- **Literary and interactive storytelling experiments**
 
-## Projects
+The roadmap is intentionally open-ended: launched features may grow, planned projects may change, and new ideas may appear.
 
-Lore Playing is intended to grow as a collection of independent projects built around the same underlying workflow.
+---
 
-Each project can explore a different story, author, mythology, literary work, or fictional universe while remaining connected through the Lore Play approach.
+## Origins
+
+Lore Playing began as **L&L (Lore and Literature)** and was later rebranded as **LP (Lore Playing)**.
+
+The project's initial idea is preserved in this historically significant [commit](https://github.com/kamilfatsa/lpw/commit/3a0bc3dc325c418acae663e6d9a4e9d39b5825a4).
+
+The earliest **Lore Play Workflow (LPW)** remains a useful preparation and play reference, but the project has grown beyond it. Lore Playing is now the wider name for the sessions, research, tools, publications, maps, digital experiences, and community projects being created around canonical stories.
+
+---
 
 ## Technology
 
-The website is built with:
+This repository contains the Lore Playing website and open-source site tooling:
 
-* [Hugo](https://gohugo.io/)
-* [Blowfish](https://blowfish.page/) with a heavily customized homepage and section layouts
-* Hugo Modules
-* GitHub Pages
-* GitHub Actions
+- [Hugo](https://gohugo.io/) static site generator
+- [Blowfish](https://blowfish.page/) theme with custom layouts and styles
+- Hugo Modules
+- Custom JavaScript and CSS
+- [Leaflet](https://leafletjs.com/) for the Literary Atlas
+- [Typst](https://typst.app/) for printable document sources
+- GitHub Pages and GitHub Actions
 
-The website source is maintained in this repository.
+---
 
 ## Local development
 
-The site is a Hugo project with a Go module dependency for the Blowfish theme.
-Install [Hugo Extended](https://gohugo.io/installation/) to run or build the site:
+### Requirements
+
+- [Hugo Extended](https://gohugo.io/installation/)
+- [Go](https://go.dev/) for Hugo Modules
+
+### Run locally
 
 ```bash
 hugo server
 ```
 
-To build the production site locally:
+Open `http://localhost:1313/`.
+
+### Build
 
 ```bash
 hugo --minify
 ```
 
-The generated site is written to `public/`.
+The production output is written to `public/`.
 
-## Literary map
+### Important folders
 
-The map defaults to STREET and also includes TOPO, SATELLITE, and DARK. DARK
-uses the Street tiles with a Leaflet filter; provider credits remain visible on
-the map. The page uses the existing Leaflet assets and needs no map API key.
-
-Printable sheet sources are maintained as Typst files in `typst/print-outs/`, while the published PDFs are stored in `static/print-outs/`.
-
-## Contributing
-
-Lore Playing is a collaborative project.
-
-Contributions can take many forms — from literary research and historical or cultural knowledge to writing, editing, design, development, and project-specific work.
-
-You do not need to be a programmer to contribute.
-
-See the project's contributor information on the website or get in touch through the Lore Playing organization.
-
-## License
-
-The Lore Playing website source code is available under the [MIT License](LICENSE).
-
-This license covers the Hugo templates, custom stylesheets, custom JavaScript,
-build configuration, and website build tooling. It does not cover the Lore
-Playing logo or brand assets, editorial and research content, data files,
-printable materials, project-specific subprojects, or TÜBİTAK 2209-A research
-details. Those materials remain subject to their own copyright or permissions.
-
-Project-specific WIP or demonstration products, including GOOF, QED, LIT,
-Frankenstein, and future Lore Playing subprojects, are excluded unless their
-own license or repository notice explicitly says otherwise.
-
-Blowfish is a third-party dependency and retains its own license and copyright.
-See [Third-party notices](THIRD_PARTY_NOTICES.md).
+| Path | Purpose |
+| --- | --- |
+| `content/` | Pages, works, roadmap, library, workflow, and print-out content |
+| `layouts/` | Hugo templates and section layouts |
+| `assets/css/` | Custom website styles |
+| `assets/js/` | Homepage and interactive features |
+| `data/` | Library, map, roadmap-support, contributor, and contribution data |
+| `typst/print-outs/` | Sources for printable documents |
+| `static/print-outs/` | Published printable PDFs |
 
 ---
 
-**L🫆RE PLAYING**
+## Contributing
+
+Lore Playing welcomes many kinds of contribution:
+
+- Literary, historical, or cultural research
+- Writing, editing, and proofreading
+- Story and character design
+- Game and session design
+- Web development and accessibility
+- Typography and visual design
+- Maps and data
+- Printable resources and publications
+
+You do not need to be a programmer to contribute. Open an issue or start a discussion with ideas, corrections, or project proposals.
+
+---
+
+## License
+
+The website source code is available under the [MIT License](LICENSE).
+
+This license applies to the Hugo templates, custom stylesheets, JavaScript, build configuration, and website tooling. It does **not** cover the Lore Playing logo or brand assets, editorial and research content, data files, printable materials, project-specific subprojects, or TÜBİTAK 2209-A research details. Those materials remain subject to their own copyright or permissions.
+
+Lore Playing is an umbrella for distinct projects, tools, and products. Each may be released as open source or remain proprietary; its own license or terms determine how it may be used. The MIT License for this website does not extend to them.
+
+Third-party dependencies retain their own licenses. See [Third-party notices](THIRD_PARTY_NOTICES.md).
+
+---
+
+<div align="center">
+
+**L🫆RE PLAY**
+
 *Role-play on the canonic stories.*
+
+[Lore Playing website](https://loreplaying.com/) ·
+[Roadmap](https://loreplaying.com/roadmap/)
+
+</div>
