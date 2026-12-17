@@ -24,6 +24,7 @@ description: "The development roadmap for Lore Playing."
 - [ ] [Collectible Cards](https://en.wikipedia.org/wiki/Collectible_card_game) (WoW ✅, Frankenstein ⌛, Fate ⌛ ...)
 - [ ] [Zine](https://en.wikipedia.org/wiki/Zine) series. (~ Fall Term of 2027)
 - [ ] [Chapbook](https://en.wikipedia.org/wiki/Chapbook) series. (~ Spring Term of 2028)
+- [ ] [Gamebook](https://en.wikipedia.org/wiki/Gamebook) series. (~ Fall Term of 2028)
 
 ## 😎 Launched
 
