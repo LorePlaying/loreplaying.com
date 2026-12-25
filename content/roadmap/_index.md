@@ -9,9 +9,10 @@ description: "The development roadmap for Lore Playing."
 - [x] [İye](https://en.wikipedia.org/wiki/%C4%B0ye)ler 2 sessions held on 2026-10-16, 2026-10-28. #turkic-mythology
 
 #### 🤔 Planned
-- [ ] [Fate](https://en.wikipedia.org/wiki/Fate/Stay_Night)like #anime, #ttrpg in the Spring Term of 2027
-- [ ] Vampire #gothic in the Spring Term of 2027
-- [ ] Frankenstein, Dracula, Wuthering Heights in the Spring Term of 2027 #english-literature #gothic
+- [ ] ⛩️ [Fate](https://en.wikipedia.org/wiki/Fate/Stay_Night)like #anime, #ttrpg in the Spring Term of 2027
+- [ ] 🧛 Vampire #gothic in the Spring Term of 2027
+- [ ] 🧟 Frankenstein, 🧛 Dracula, 🌬️ Wuthering Heights in the Spring Term of 2027 #english-literature #gothic
+- [ ] 🐙 New contributors will be added to the project.
 
 ## Features
 #### Tools
