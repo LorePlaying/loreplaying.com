@@ -12,7 +12,8 @@ description: "The development roadmap for Lore Playing."
 - [ ] ⛩️ [Fate](https://en.wikipedia.org/wiki/Fate/Stay_Night)like #anime, #ttrpg in the Spring Term of 2027
 - [ ] 🧛 Vampire #gothic in the Spring Term of 2027
 - [ ] 🧟 Frankenstein, 🧛 Dracula, 🌬️ Wuthering Heights in the Spring Term of 2027 #english-literature #gothic
-- [ ] 🐙 New contributors will be added to the project.
+- [ ] 🐙 New contributors will be add to the project.
+- [ ] 🧑‍💻 Vibe Coding Workshops (Participants will fork an LM Screen tool as a repo  to their own accounts and customize it with an appropriate LLM agent).
 
 ## Features
 #### Tools
